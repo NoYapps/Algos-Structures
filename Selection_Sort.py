@@ -5,6 +5,12 @@
 # Initially, the sorted part is empty, and the unsorted part is the entire list. 
 # The algorithm continues to select and swap elements until the entire list is sorted.
 
+#COMPLEXITY 
+#Time compeleity = O(n^2), for best worst and average case 
+#Calculation (two loops nested) =  O(n) * O(n) = O(n^2)
+
+#Space complexity = O(1) - in place algorithm
+
 def selection_sort(arr):
     size = len(arr)
     for i in range(size):
